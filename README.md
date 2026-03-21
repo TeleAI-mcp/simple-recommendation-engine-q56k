@@ -1,2 +1,3 @@
-# simple-recommendation-engine-q56k
-A AI-powered recommendation system for modern development workflows
+# Simple Recommendation Engine Q56K
+
+A AI-powered recommendation system for modern development workflows.
